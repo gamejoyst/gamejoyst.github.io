@@ -16868,3 +16868,4 @@ theagenticx.ai,729329,RESELLER
 smilewanted.com,5977,RESELLER
 inmobi.com,966ff31f49944e4092fcd6ba8d6b3c4d,RESELLER,83e75a7ae333ca9d
 smartadserver.com,3160,RESELLER,060d053dcf45cbf3
+google.com, pub-5582226006165721, DIRECT, f08c47fec0942fa0
