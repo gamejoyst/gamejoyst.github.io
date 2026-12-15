@@ -1,3 +1,6 @@
+#undrads
+google.com, pub-1062972861553303, DIRECT, f08c47fec0942fa0
+adapex.io, s5969, DIRECT
 #Geniee
 google.com, pub-7945044863874787, RESELLER, f08c47fec0942fa0
 google.com,pub-6582910611188121,RESELLER,f08c47fec0942fa0
