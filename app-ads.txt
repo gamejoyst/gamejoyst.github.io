@@ -17090,3 +17090,4 @@ smartadserver.com,3160,RESELLER,060d053dcf45cbf3
 google.com, pub-5582226006165721, DIRECT, f08c47fec0942fa0
 google.com, pub-1062972861553303, DIRECT, f08c47fec0942fa0
 adapex.io, s5969, DIRECT
+liftoff.ai, 617ba86500c0540018bc1728, DIRECT, c107d686becd2d77
